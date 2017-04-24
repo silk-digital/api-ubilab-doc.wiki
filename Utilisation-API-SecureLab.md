@@ -69,7 +69,7 @@ Une fois John Doe crée il suffit de d'utiliser les login / mdp pour se logger s
 Ensuite n'hésitez pas à aller dans le menu latéral et de cliquer sur INR.
 Sur IOS c'est à ce moment la qu'il faut accepter l'activation du PUSH.
 
-Une fois que vous avez accepté  l'activation il suffira d'envoyer des PUSH Inr (CF méthode 2) et vous verrez chaque INR générer un message PUSH sur le téléphone. 
+Une fois que vous avez accepté  l'activation il suffira d'envoyer des PUSH Inr (cf étape 1) et vous verrez chaque INR générer un message PUSH sur le téléphone. 
 
 
 
