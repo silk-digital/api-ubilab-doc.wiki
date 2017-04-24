@@ -24,8 +24,7 @@ Pour invalider un token (requête DELETE) :
 ```shell
 https://beta-secure-lab.ubilab.io/access/token/[token]
 ```
-Étape 2
--------------
+## Étape 2 : Envoyer des messages INR
 
 Il est maintenant possible de poster une INR en utilisante le token dans l'URL. Pour ça, il suffit de faire une requête POST sur l'adresse suivante:
 
@@ -69,3 +68,5 @@ La requête (GET)
 ```shell
 https://beta-secure-lab.ubilab.io/result/next/0/20
 ```
+
+# Étape 3 : Tester l'envoi des push INR
