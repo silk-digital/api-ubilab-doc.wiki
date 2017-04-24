@@ -37,28 +37,28 @@ Ci-dessous, un exemple du JSON à mettre dans le body de la requête
 
 ```JSON
 {
-	"msg_type": "inr_simple",
-    "correspondent": {
-	    "idCorrespondent": "codeInformatique",
-		"profil": "ide",
-	    "firstName": "John",
-        "lastName": "Doe",
-        "mobile": "0677777777",
-        "email": "test@test.com" //optionnel
-    },
-    "patient": {
-		"idPatient": "-1",
-		"firstName": "Patient",
-		"lastName": "lastName",
-		"birthdayDate": "06-02-1955",
-		"socialSecurityId": "123434564758"
-    },
-    "result": {
-    	"idResult": "idresultat",
-    	"dateOfResult": 1487775692,
-    	"msg_type": "inr_simple",
-    	"msg_raw":"message INR"
-    }
+  "msg_type": "inr_simple",
+  "correspondent": {
+    "idCorrespondent": "codeInformatique",
+    "profil": "ide",
+    "firstName": "John",
+    "lastName": "Doe",
+    "mobile": "0677777777",
+    "email": "test@test.com" //optionnel
+  },
+  "patient": {
+    "idPatient": "-1",
+    "firstName": "Patient",
+    "lastName": "lastName",
+    "birthdayDate": "06-02-1955",
+    "socialSecurityId": "123434564758"
+  },
+  "result": {
+    "idResult": "idresultat",
+    "dateOfResult": 1487775692,
+    "msg_type": "inr_simple",
+    "msg_raw": "message INR"
+  }
 }
 ```
 
