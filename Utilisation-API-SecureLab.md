@@ -69,4 +69,29 @@ La requête (GET)
 https://beta-secure-lab.ubilab.io/result/next/0/20
 ```
 
-# Étape 3 : Tester l'envoi des push INR
+## Étape 3 : Tester l'envoi des push INR
+
+Veuillez vous connecter sur l'instance Ubilab de votre choix (Celle correspondant à votre Token). 
+Créez un IDE avec un login / mdp mais surtout avec un code informatique unique, c'est à l'aide du code informatique que vous enverrez dans le webservice que nous allons pouvoir retrouver la personne dans Ubilab. 
+
+### Pour notre exemple nous créons un IDE test nommé : 
+
+**Prénom** : John
+
+**Nom** : Doe
+
+**Code Informatique** : code_info_1
+
+**Mobile** : 0633671086
+
+**Email** : test@silk-digital.com
+
+### Se connecter sur l'application mobile Ubilab (ou l'application mobile personnalisé de votre laboratoire)
+Une fois John Doe crée il suffit de d'utiliser les login / mdp pour se logger sur l'application mobile. 
+Ensuite n'hésitez pas à aller dans le menu latéral et de cliquer sur INR.
+Sur IOS c'est à ce moment la qu'il faut accepter l'activation du PUSH.
+
+Une fois que vous avez accepté  l'activation il suffira d'envoyer des PUSH Inr (CF méthode 2) et vous verrez chaque INR générer un message PUSH sur le téléphone. 
+
+
+
