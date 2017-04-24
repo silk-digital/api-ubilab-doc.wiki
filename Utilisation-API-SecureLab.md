@@ -50,7 +50,7 @@ Ci-dessous, un exemple du JSON à mettre dans le body de la requête
     "firstName": "Patient",
     "lastName": "lastName",
     "birthdayDate": "06-02-1955",
-    "socialSecurityId": "123434564758"
+    "socialSecurityId": "123434564758" //optionnel
   },
   "result": {
     "idResult": "idresultat",
