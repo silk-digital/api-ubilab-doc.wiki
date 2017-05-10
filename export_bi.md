@@ -3,15 +3,15 @@
 
 Définition des champs : 
 Chaque champ est préfixé de la section dans l'interface codée sur 4 caractères
-EXAM_
-PREL_
-CONV_
-DOCU_
-PATT_
-TECH_
-TARF_
-SSTR_
-ACCR_
+* EXAM_
+* PREL_
+* CONV_
+* DOCU_
+* PATT_
+* TECH_
+* TARF_
+* SSTR_
+* ACCR_
 
 les entêtes de fichier ne contiennent pas de caractères spéciaux, pas d’espace, pas d’accent, et tout est en majuscule.
 
